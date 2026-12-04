@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Expert Doctors | Ashfaq Memorial Hospital Karachi</title>
+    <meta name="description" content="Meet our highly qualified specialists at Ashfaq Memorial Hospital. Best Gynaecologists, Surgeons, and Pediatricians in Karachi.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+<div class="top-bar">
+    <div class="container">
+        <div class="contact-info">
+            <a href="tel:+922112345678"><i class="fas fa-phone-alt"></i> +92 21 12345678</a>
+            <a href="mailto:info@ashfaqmemorial.com"><i class="fas fa-envelope"></i> info@ashfaqmemorial.com</a>
+            <span class="emergency-tag"><i class="fas fa-ambulance"></i> 24/7 Emergency</span>
+        </div>
+
+        <div class="top-bar-right">
+            <div class="social-icons">
+                <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+           
+        </div>
+    </div>
+</div>
+  <header class="main-header">
+    <div class="logo-container">
+        <img src="as.jpg" alt="Ashfaq Memorial Hospital Logo" class="logo">
+        <span class="hospital-name"></span>
+    </div>
+    
+    <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+    
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="careers.html">Careers</a></li>
+        </ul>
+    </nav>
+    <button id="openModalBtn">Book Appointment</button>
+</header>
+
+    <section class="doctors-hero">
+        <h1>Meet Our Specialists</h1>
+        <p>Dedicated to providing world-class healthcare with compassion.</p>
+    </section>
+
+    <div class="filter-container">
+        <label for="dept-filter">Find Specialist by Department:</label>
+        <select id="dept-filter" onchange="filterDoctors()">
+            <option value="all">All Departments</option>
+            <option value="gynae">GYNAE / OBS</option>
+            <option value="medicine">General Medicine</option>
+            <option value="surgery">General Surgery</option>
+            <option value="cardio">Cardiology</option>
+            <option value="skin">Skin / Dermatology</option>
+            <option value="peds">Pediatrics</option>
+            <option value="orthro">Orthopedics</option>
+            <option value="ENT">ENT</option>
+        </select>
+    </div>
+
+    <section class="doctors-grid" id="doctors-list">
+        
+        <div class="dr-card" data-dept="gynae">
+            <div class="dr-img-box"><i class="fas fa-user-md"></i></div>
+            <h3>Dr. Naseem Ahmed</h3>
+            <p class="dr-tag">Chief Gynaecologist</p>
+            <p class="dr-edu">MBBS, FRCOG</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. Naseem Ahmed', 'Chief Gynaecologist', 'MBBS, FRCOG', 'GYNAE / OBS', 'Mon - Sat: 5PM - 8PM')">View Details</button>
+        </div>
+        <div class="dr-card" data-dept="gynae">
+            <div class="dr-img-box"><i class="fas fa-user-md"></i></div>
+            <h3>Dr. furqana</h3>
+            <p class="dr-tag"> Gynaecologist</p>
+            <p class="dr-edu">MBBS, FRCOG</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. furqana', ' Gynaecologist', 'MBBS, FRCOG', 'GYNAE / OBS', 'Mon - Sat: 8PM - 7PM')">View Details</button>
+        </div>
+
+        <div class="dr-card" data-dept="gynae">
+            <div class="dr-img-box"><i class="fas fa-user-md"></i></div>
+            <h3>Dr. Nighat Khalid</h3>
+            <p class="dr-tag">Consultant Gynaecologist</p>
+            <p class="dr-edu">MBBS, DGO, MCPS</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. Nighat Khalid', 'Consultant Gynaecologist', 'MBBS, DGO, MCPS', 'GYNAE / OBS', 'By Appointment')">View Details</button>
+        </div>
+
+        <div class="dr-card" data-dept="medicine">
+            <div class="dr-img-box"><i class="fas fa-user-md"></i></div>
+            <h3>Dr. K.U. Makki</h3>
+            <p class="dr-tag">General Physician</p>
+            <p class="dr-edu">MBBS, MCPS, FCPS</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. K.U. Makki', 'General Physician', 'MBBS, MCPS, FCPS', 'General Medicine', 'Mon - Fri: 10AM - 1PM')">View Details</button>
+        </div>
+
+        <div class="dr-card" data-dept="cardio">
+            <div class="dr-img-box"><i class="fas fa-heartbeat"></i></div>
+            <h3>Prof. Dr. Zia Yaqoob</h3>
+            <p class="dr-tag">Cardiologist</p>
+            <p class="dr-edu">M.D., FACC</p>
+            <button class="view-btn" onclick="openDrDetails('Prof. Dr. Zia Yaqoob', 'Cardiologist', 'M.D., FACC', 'Cardiology', 'By Appointment')">View Details</button>
+        </div>
+
+        
+        <div class="dr-card" data-dept="ENT">
+            <div class="dr-img-box"><i class="fas fa-heartbeat"></i></div>
+            <h3>Dr. Qaiser Sajjad (MBBS, DLO, FICS)</h3>
+            <p class="dr-tag">ENT Specialist</p>
+            <p class="dr-edu">MBBS, DLO, FICS</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. Qaiser Sajjad (MBBS, DLO, FICS)', 'ENT Specialist', 'MBBS, DLO, FICS', 'ENT', 'By Appointment')">View Details</button>
+        </div>
+        
+          <div class="dr-card" data-dept="ENT">
+            <div class="dr-img-box">
+                <!-- <i class="fas fa-heartbeat"></i> -->
+                 <img src="dr.jpg" alt="dr">
+            </div>
+            <h3>Dr. Tarique Zahid Khan (MBBS, DLO, FICS)</h3>
+            <p class="dr-tag">ENT Specialist</p>
+            <p class="dr-edu">MBBS, DLO, FICS</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. Tarique Zahid Khan (MBBS, DLO, FICS)', 'ENT Specialist', 'MBBS, DLO, FICS', 'ENT', 'By Appointment')">View Details</button>
+        </div>
+
+        <div class="dr-card" data-dept="cardio">
+            <div class="dr-img-box">
+                <!-- <i class="fas fa-heartbeat"></i> -->
+                 <img src="dr.jpg" alt="dr">
+            </div>
+            <h3>Dr. A.R Iftikhar Syed MBBS, DTM, DTCD, DIP (UK)</h3>
+            <p class="dr-tag">ENT Specialist</p>
+            <p class="dr-edu">MBBS, DLO, FICS</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. A.R Iftikhar Syed (MBBS, DTM, DTCD, DIP (UK))', 'ENT Specialist', 'MBBS, DLO, FICS', 'ENT', 'By Appointment')">View Details</button>
+        </div>
+
+       <div class="dr-card" data-dept="orthro">
+            <div class="dr-img-box"><i class="fas fa-heartbeat"></i></div>
+            <h3>Dr. Ucksy Mallick </h3>
+            <p class="dr-tag">Orthopedic Specialist</p>
+            <p class="dr-edu">MBBS, DLO, FICS</p>
+            <button class="view-btn" onclick="openDrDetails('Dr. Ucksy Mallick (MBBS, MPA, DSM (BRD), DDC CRA)', 'ENT Specialist', 'MBBS, DLO, FICS', 'ENT', 'By Appointment')">View Details</button>
+        </div>
+
+        </section>
+
+    <div id="drModal" class="dr-modal">
+        <div class="dr-modal-content">
+            <span class="close-dr" onclick="closeDrModal()">&times;</span>
+            <div class="dr-modal-header">
+                <i class="fas fa-user-md-chat fa-3x"></i>
+                <h2 id="modal-dr-name">Doctor Name</h2>
+                <p id="modal-dr-specialty">Specialization</p>
+            </div>
+            <div class="dr-modal-body">
+                <p><strong><i class="fas fa-graduation-cap"></i> Qualification:</strong> <span id="modal-dr-edu"></span></p>
+                <p><strong><i class="fas fa-hospital"></i> Department:</strong> <span id="modal-dr-dept"></span></p>
+                <p><strong><i class="fas fa-clock"></i> Timings:</strong> <span id="modal-dr-time"></span></p>
+                <hr>
+                <p class="dr-note">Note: For exact timings and confirmation, please call our 24/7 hotline.</p>
+                <button class="book-now-btn" onclick="closeDrModal(); document.getElementById('openModalBtn').click();">Book This Doctor</button>
+            </div>
+        </div>
+    </div>
+
+     <section class="contact-strip">
+        <div class="strip-item">
+            <i class="fas fa-phone-volume"></i>
+            <div>
+                <h3>Emergency? Call Now!</h3>
+                <p>(021) 34822261-65</p>
+            </div>
+        </div>
+        <div class="strip-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+                <h3>Find Us</h3>
+                <p>13/C Main University Rd, Karachi</p>
+            </div>
+        </div>
+        <div class="strip-item">
+            <i class="fas fa-calendar-check"></i>
+            <div>
+                <h3>Book Online</h3>
+                <p>Schedule your appointment easily.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 13/C Main University Rd, Karachi</p>
+                <p><i class="fas fa-phone"></i> (021) 34822261-65</p>
+                <p><i class="fas fa-envelope"></i> info@amh.com.pk</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Patient Rights</a></li>
+                    <li><a href="#">Health Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section social">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="current-year"></span> Ashfaq Memorial Hospital. All Rights Reserved.
+        </div>
+    </footer>
+    
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>Book Your Appointment</h2>
+                <p>Please fill out the details below. Our team will contact you shortly.</p>
+            </div>
+            
+            <form id="appointmentForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Patient Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Age *</label>
+                        <input type="number" id="age" name="age" required min="1" max="120" placeholder="e.g., 35">
+                    </div>
+                </div>
+                   <div class="form-row">
+                    <div class="form-group">
+                        <label for="name"> Father Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your father name">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <input type="text" id="address" name="address" required placeholder="Your address">
+                    </div>
+                </div>
+                   <div class="form-row">
+                    <div class="form-group">
+                        <label for="num">Phone Number *</label>
+                         <input type="number" id="num" name="num"  placeholder="e.g., 35">
+
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Select Doctor *</label>
+                        <select id="doctor" name="doctor" required>
+                            <option value="">Dr. nighat khalid</option>
+                            <option value="cardiology">Dr. wiquare</option>
+                            <option value="pediatrics">Dr. K.U.Makki</option>
+                            <option value="surgery">Dr. Ghulam Mustafa</option>
+                            <option value="orthopedics">Dr. misbha</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="department">Select Department *</label>
+                        <select id="department" name="department" required>
+                            <option value="">Choose Department</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="surgery">General Surgery</option>
+                            <option value="orthopedics">Orthopedics</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Appointment Time *</label>
+                        <input type="datetime-local" id="time" name="time" required>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                     <button type="submit" class="submit-btn">Submit Appointment Request</button>
+                </div>
+            </form>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <i class="fas fa-check-circle"></i>
+                <h3>Appointment Booked Successfully!</h3>
+                <p>Thank you for submitting your request. We will contact you shortly to confirm the exact date and time.</p>
+                <button class="close-modal-btn">Close</button>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
